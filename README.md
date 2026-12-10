@@ -91,7 +91,7 @@ LLMs read the field-degradation literature and extract every reported annual deg
 
 ### Get the data and code
 
-- **Data**: [`field_degradation_dataset/pv_field_degradation_records_v3.csv`](field_degradation_dataset/pv_field_degradation_records_v3.csv) (release v3.0), also on [DuraMAT DataHub](https://datahub-duramat.nlr.gov/data-repo/projects/8c329288-3b34-46ad-9ec5-d62bb06dd664/datasets/9d8e61a8-652b-4de0-949c-dd83010f516d)
+- **Download data**: [DuraMAT DataHub](https://datahub-duramat.nlr.gov/data-repo/projects/8c329288-3b34-46ad-9ec5-d62bb06dd664/datasets/9d8e61a8-652b-4de0-949c-dd83010f516d) (release v3.0, `pv_field_degradation_records_v3.csv`)
 - **Column description and analysis sets**: [`field_degradation_dataset/README.md`](field_degradation_dataset/README.md)
 - **LLM extraction code and prompt**: [`llm_extraction/`](llm_extraction/)
 - **Interactive map**: [pvtools.lbl.gov/field-degradation](https://pvtools.lbl.gov/field-degradation)

@@ -4,11 +4,9 @@ Field-measured annual degradation rates of PV modules and systems, extracted fro
 
 > B. Li, D. Jordan, M. Springer, R. Daxini, D. Chin, M. H. Rahman, A. Jain, "Global Photovoltaic Field Degradation Analysis from an Open Dataset Built by Large Language Model Literature Mining", under review.
 
-## Files
+## Download
 
-| File | Content |
-|---|---|
-| `pv_field_degradation_records_v3.csv` | 2,113 records, one per reported degradation rate, sorted by publication year and paper |
+The data file `pv_field_degradation_records_v3.csv` (2,113 records, one per reported degradation rate, sorted by publication year and paper) is available on [DuraMAT DataHub](https://datahub-duramat.nlr.gov/data-repo/projects/8c329288-3b34-46ad-9ec5-d62bb06dd664/datasets/9d8e61a8-652b-4de0-949c-dd83010f516d). This page describes its columns.
 
 The LLM extraction code and prompt are in `../llm_extraction/`.
 
