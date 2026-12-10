@@ -59,13 +59,13 @@ LLMs read the field-degradation literature and extract every reported annual deg
 
 | Records | Papers | Countries & regions | Rate extraction accuracy |
 |:---:|:---:|:---:|:---:|
-| **2,210** | **662** | **78** | **95.9%** |
+| **2,113** | **655** | **77** | **95.9%** |
 
 ### Pipeline
 
 - Sources: **Scopus** and **EU PVSEC** papers
-- **ChatGPT** abstract screening, **Claude** full-text extraction, **ChatGPT** cross-check
-- **1,675** records with complete rate, technology, duration and location
+- **ChatGPT** abstract screening, **Claude** full-text extraction, **Claude** and **ChatGPT** validation
+- **1,607** records with complete technology, duration and location
 
 <p align="center">
   <img src="doc_img/pipeline.png" width="80%"/>
@@ -74,7 +74,7 @@ LLMs read the field-degradation literature and extract every reported annual deg
 ### Global map
 
 - One point per site, colored by degradation rate
-- Most records from **Asia** (35%) and **Europe** (26%)
+- Most records from **Asia** (34%) and **Europe** (27%)
 
 <p align="center">
   <img src="doc_img/rate_map.png" width="80%"/>
@@ -82,29 +82,30 @@ LLMs read the field-degradation literature and extract every reported annual deg
 
 ### Degradation rate distribution
 
-- Median **−0.96 %/year** for all data (1,473 records)
-- Median **−0.80 %/year** without reported faults (649 records)
+- Median **−0.97 %/year** for all data (1,401 records)
+- Median **−0.79 %/year** without reported faults (607 records)
 
 <p align="center">
   <img src="doc_img/rate_distribution.png" width="420"/>
 </p>
 
-### Get the data
+### Get the data and code
 
-- **Download data**: [DuraMAT DataHub](https://datahub-duramat.nlr.gov/data-repo/projects/8c329288-3b34-46ad-9ec5-d62bb06dd664/datasets/9d8e61a8-652b-4de0-949c-dd83010f516d)
-- **Column description**: [`field_degradation_dataset/README.md`](field_degradation_dataset/README.md)
+- **Data**: [`field_degradation_dataset/pv_field_degradation_records_v3.csv`](field_degradation_dataset/pv_field_degradation_records_v3.csv) (release v3.0), also on [DuraMAT DataHub](https://datahub-duramat.nlr.gov/data-repo/projects/8c329288-3b34-46ad-9ec5-d62bb06dd664/datasets/9d8e61a8-652b-4de0-949c-dd83010f516d)
+- **Column description and analysis sets**: [`field_degradation_dataset/README.md`](field_degradation_dataset/README.md)
+- **LLM extraction code and prompt**: [`llm_extraction/`](llm_extraction/)
 - **Interactive map**: [pvtools.lbl.gov/field-degradation](https://pvtools.lbl.gov/field-degradation)
 
 ### How to cite
 
-> B. Li, D. C. Jordan, M. Springer, D. Chin, R. Daxini, and A. Jain, "Global PV field degradation database," version 1.0, DuraMAT DataHub, 2026. https://datahub-duramat.nlr.gov/data-repo/projects/8c329288-3b34-46ad-9ec5-d62bb06dd664/datasets/9d8e61a8-652b-4de0-949c-dd83010f516d
+> B. Li, D. C. Jordan, M. Springer, R. Daxini, D. Chin, M. H. Rahman, and A. Jain, "Global PV field degradation database," version 3.0, DuraMAT DataHub, 2026. https://datahub-duramat.nlr.gov/data-repo/projects/8c329288-3b34-46ad-9ec5-d62bb06dd664/datasets/9d8e61a8-652b-4de0-949c-dd83010f516d
 
 ```bibtex
 @misc{li2026pvfielddegradation,
   title        = {Global PV field degradation database},
-  author       = {Li, Baojie and Jordan, Dirk C. and Springer, Martin and Chin, Darren and Daxini, Rajiv and Jain, Anubhav},
+  author       = {Li, Baojie and Jordan, Dirk C. and Springer, Martin and Daxini, Rajiv and Chin, Darren and Rahman, Md Habibur and Jain, Anubhav},
   year         = {2026},
-  version      = {1.0},
+  version      = {3.0},
   publisher    = {DuraMAT DataHub},
   howpublished = {\url{https://datahub-duramat.nlr.gov/data-repo/projects/8c329288-3b34-46ad-9ec5-d62bb06dd664/datasets/9d8e61a8-652b-4de0-949c-dd83010f516d}}
 }
